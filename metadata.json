@@ -1,0 +1,6 @@
+{
+  "name": "Empty Classroom Detection System",
+  "description": "Smart classroom occupancy and timetable detection system with real-time availability check, overlap prevention, admin portal, and full Django/MySQL code generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
